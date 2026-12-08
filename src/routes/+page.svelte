@@ -17,6 +17,62 @@
 		</div>
 	</div>
 </section>
+
+<!-- Nueva sección comercial: venta de combustibles -->
+<section
+	id="combustibles"
+	class="scroll-mt-24 mt-0 rounded-none border-y-4 border-red-700 bg-gradient-to-b from-white to-slate-50 px-4 py-8 shadow-[0_8px_24px_rgba(15,67,102,0.16)] md:px-10 md:py-12"
+	aria-labelledby="combustibles-title"
+>
+	<div class="mx-auto flex max-w-6xl flex-col items-center gap-7">
+		<div class="text-center">
+			<p class="mb-2 text-sm font-bold uppercase tracking-[0.2em] text-red-700">
+				Nuevo servicio
+			</p>
+			<h2 id="combustibles-title" class="text-3xl font-extrabold uppercase text-blue-900 md:text-5xl">
+				Venta de gasolina y diésel
+			</h2>
+			<p class="mt-3 text-base text-slate-700 md:text-lg">
+				Habana Nueva, Guanabacoa, La Habana
+			</p>
+		</div>
+
+		<img
+			class="h-auto w-full max-w-5xl rounded-xl shadow-lg"
+			src="/others/anuncio-gasolina-diesel.webp"
+			alt="Venta de gasolina y diésel en Habana Nueva, Guanabacoa. Compra mínima de 100 litros. Somos MIPYME y damos factura. Teléfono 55150045."
+			loading="lazy"
+			decoding="async"
+		/>
+
+		<div class="grid w-full max-w-4xl gap-4 text-center sm:grid-cols-3">
+			<div class="rounded-xl bg-slate-50 p-5">
+				<p class="text-sm font-semibold uppercase tracking-wide text-slate-500">Ubicación</p>
+				<p class="mt-2 font-bold text-blue-900">Habana Nueva, Guanabacoa</p>
+			</div>
+			<div class="rounded-xl bg-slate-50 p-5">
+				<p class="text-sm font-semibold uppercase tracking-wide text-slate-500">Compra mínima</p>
+				<p class="mt-2 text-2xl font-extrabold text-blue-900">100 litros</p>
+			</div>
+			<div class="rounded-xl bg-slate-50 p-5">
+				<p class="text-sm font-semibold uppercase tracking-wide text-slate-500">Documentación</p>
+				<p class="mt-2 font-bold text-blue-900">Damos Factura</p>
+			</div>
+		</div>
+
+		<div class="flex flex-col items-center gap-4 text-center">
+			<p class="font-bold text-blue-900">Somos MIPYME</p>
+			<a
+				href="tel:+5355150045"
+				class="inline-flex min-h-14 items-center justify-center rounded-full bg-red-700 px-8 py-4 text-lg font-extrabold text-white shadow-lg transition hover:bg-red-800 focus:outline-none focus:ring-4 focus:ring-red-300"
+				aria-label="Llamar al 55150045"
+			>
+				☎&nbsp; Llamar ahora: 55150045
+			</a>
+		</div>
+	</div>
+</section>
+
 <section class="px-8 py-10 md:p-16 flex grow flex-col gap-10 mx-auto max-w-screen-2xl">
 	<div class="flex flex-col gap-10 md:flex-row">
 			<article
@@ -272,60 +328,4 @@
 			</div>
 		</article>
 	</div>
-
-	<!-- Nueva sección comercial: venta de combustibles -->
-	<section
-		id="combustibles"
-		class="scroll-mt-24 mt-12 rounded-2xl bg-white p-5 shadow-[0_0_12px_0px_#cecece] md:p-10"
-		aria-labelledby="combustibles-title"
-	>
-		<div class="mx-auto flex max-w-6xl flex-col items-center gap-7">
-			<div class="text-center">
-				<p class="mb-2 text-sm font-bold uppercase tracking-[0.2em] text-red-700">
-					Nuevo servicio
-				</p>
-				<h2 id="combustibles-title" class="text-3xl font-extrabold uppercase text-blue-900 md:text-5xl">
-					Venta de gasolina y diésel
-				</h2>
-				<p class="mt-3 text-base text-slate-700 md:text-lg">
-					Habana Nueva, Guanabacoa, La Habana
-				</p>
-			</div>
-
-			<img
-				class="h-auto w-full max-w-5xl rounded-xl shadow-lg"
-				src="/others/anuncio-gasolina-diesel.webp"
-				alt="Venta de gasolina y diésel en Habana Nueva, Guanabacoa. Compra mínima de 100 litros. Somos MIPYME y damos factura. Teléfono 55150045."
-				loading="lazy"
-				decoding="async"
-			/>
-
-			<div class="grid w-full max-w-4xl gap-4 text-center sm:grid-cols-3">
-				<div class="rounded-xl bg-slate-50 p-5">
-					<p class="text-sm font-semibold uppercase tracking-wide text-slate-500">Ubicación</p>
-					<p class="mt-2 font-bold text-blue-900">Habana Nueva, Guanabacoa</p>
-				</div>
-				<div class="rounded-xl bg-slate-50 p-5">
-					<p class="text-sm font-semibold uppercase tracking-wide text-slate-500">Compra mínima</p>
-					<p class="mt-2 text-2xl font-extrabold text-blue-900">100 litros</p>
-				</div>
-				<div class="rounded-xl bg-slate-50 p-5">
-					<p class="text-sm font-semibold uppercase tracking-wide text-slate-500">Documentación</p>
-					<p class="mt-2 font-bold text-blue-900">Damos Factura</p>
-				</div>
-			</div>
-
-			<div class="flex flex-col items-center gap-4 text-center">
-				<p class="font-bold text-blue-900">Somos MIPYME</p>
-				<a
-					href="tel:+5355150045"
-					class="inline-flex min-h-14 items-center justify-center rounded-full bg-red-700 px-8 py-4 text-lg font-extrabold text-white shadow-lg transition hover:bg-red-800 focus:outline-none focus:ring-4 focus:ring-red-300"
-					aria-label="Llamar al 55150045"
-				>
-					☎&nbsp; Llamar ahora: 55150045
-				</a>
-			</div>
-		</div>
-	</section>
-
 </section>
